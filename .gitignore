@@ -1,0 +1,93 @@
+
+
+# ===========================================
+# Laravel 12 - .gitignore Profesional
+# ===========================================
+
+# Composer y dependencias PHP
+/vendor/
+composer.lock
+
+# Node.js y dependencias de frontend
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Archivos de entorno
+.env
+.env.*
+!.env.example
+
+# Caché, logs y sesiones
+/storage/*.key
+/storage/app/public
+/storage/framework/*
+!/storage/framework/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Archivos temporales del framework
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Archivos de compilación y build
+/public/hot
+/public/storage
+/public/build
+/public/js
+/public/css
+/public/mix-manifest.json
+/public/vendor
+
+# Archivos generados por IDEs o sistemas
+.idea/
+.vscode/
+nbproject/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Archivos de testing y coverage
+phpunit.xml
+phpunit.result.cache
+coverage/
+reports/
+
+# Archivos temporales o de desarrollo
+*.log
+*.cache
+*.tmp
+*.swp
+*.bak
+
+# Archivos de despliegue
+.env.production
+.env.local
+.env.backup
+docker-compose*.yml
+Dockerfile
+Homestead.yaml
+Homestead.json
+.vagrant/
+
+# Archivos de servidor o hosting
+.htaccess
+nginx.conf
+
+# Archivos de CI/CD
+/.github/
+.gitlab-ci.yml
+/.circleci/
+
+# ===========================================
+# Fin del archivo .gitignore
+# ===========================================
